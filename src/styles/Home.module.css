@@ -1,0 +1,7 @@
+.home {
+  width: 98vw;
+  height: 15rem;
+  background-color: #c4c6ca;
+  display: flex;
+  flex-direction: column;
+}
