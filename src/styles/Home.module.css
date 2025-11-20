@@ -1,7 +1,10 @@
 .home {
   width: 98vw;
   height: 15rem;
-  background-color: #c4c6ca;
+  background-color: blue;
   display: flex;
+  justify-content: space-between;
   flex-direction: column;
+  color: white
+  
 }

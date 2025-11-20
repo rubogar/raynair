@@ -8,7 +8,6 @@ function MainMenu() {
   <div className={style.main_menu}>
     <Logo />
     <Navegador />
-
   </div>
   )
 }

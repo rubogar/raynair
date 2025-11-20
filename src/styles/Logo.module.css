@@ -1,5 +1,5 @@
 .logo{
-    width: 90%;
-    height: 90%;
-    background-color: coral;
+    width: 15%;
+    height: 100%;
+    display: flex;
 }

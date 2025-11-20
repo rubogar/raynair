@@ -2,10 +2,10 @@ import React from 'react'
 import style from '../styles/Logo.module.css';
 
 function Logo() {
-  return 
+  return (
   <div className={style.logo}>
-
-  </div>
+    RYANAIR
+  </div>)
 }
 
 export default Logo

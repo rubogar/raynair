@@ -4,7 +4,7 @@ import style from '../styles/BotonDestino.module.css'
 function BotonDestino() {
   return (
     <div className={style.btn_destino}>
-      <button>Destino</button>
+      <button>Buscar</button>
     </div>
   );
 }

@@ -1,5 +1,14 @@
 .btn_destino{
-    width: 50%;
+    display: flex;
+    flex-direction: column;
+    width: 20%;
     height: 100%;
-    background-color: brown;
+    justify-content: flex-end;
+  
+}
+
+button{
+    width: 90%;
+    height: 32%;
+    background-color: #f1c933;
 }

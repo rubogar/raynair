@@ -5,26 +5,12 @@ function Navegador() {
   return (
     <nav className={style.navegador}>
       <ul>
-        <li>
-          <a href=""></a>
-        </li>
-        <li>
-          <a href=""></a>
-        </li>
-        <li>
-          <a href=""></a>
-        </li>
-        <li>
-          <a href=""></a>
-        </li>
-        <li>
-          <a href=""></a>
-        </li>
-        <li>
-          <a href="">
-            <img src="" alt="" />
-          </a>
-        </li>
+        <li>Planear</li>
+        <li>Mis reservas</li>
+        <li>Registrarse</li>
+        <li>Iniciar sesión</li>
+        <li>Ayuda</li>
+        <li>Español</li>
       </ul>
     </nav>
   );

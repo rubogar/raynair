@@ -1,5 +1,14 @@
 .cat_search{
-    width: 50%;
-    height: 50%;
-    background-color: gold;
+
+    display: flex;
+    flex-direction: column;
+
+    width: 80%;
+    height: 100%;
+}
+ul{
+
+    display: flex;
+    gap: 2rem;
+    justify-content: space-between;
 }

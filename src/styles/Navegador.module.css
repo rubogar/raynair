@@ -1,6 +1,14 @@
 .navegador{
-    width: 90%;
-    height: 90%;
-    background-color: blueviolet;
+    width: 85%;
+    height: 100%;
+    display: flex;
+    justify-content: flex-end;
+}
+ul{
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+    justify-items: end;
 
 }
